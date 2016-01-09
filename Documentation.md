@@ -35,7 +35,7 @@ This library is not intended to be directly usable from the graphical CLI.
 
 Major sections should be marked with `/** two-asterisk **/` level comments and minor sections should be marked with `/** three-asterisk ***/` level comments.
 
-All functions and fields should be fully described with `//doubleslash` commentary. If applicable, runtime and space bounds should be provided. They should be separated with at least one blank line. Variable and function names must be descriptive.
+All functions and fields should be fully described with `//doubleslash` commentary. If expensive, runtime and space bounds should be provided. They should be separated with at least one blank line. Variable and function names must be descriptive.
 
 #### Structure
 
