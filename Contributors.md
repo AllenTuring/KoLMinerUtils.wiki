@@ -1,4 +1,14 @@
+###Table of Contents
+
+* [Allen Jiang](https://github.com/AllenTuring/KoLMinerUtils/wiki/Contributors#allen-jiang)
+
+&nbsp;
+
+***
+
+
 #### Allen Jiang
+
 Allen is a UC Berkeley EECS (Electrical Engineering and Computer Science) student from Louisville, Kentucky. He's passionate about automation and intelligent software design. His past projects in computer science have primarily focused on applications of computer science in research (almost all protected under NDA, academic honor, or other nonpublishing restrictions :cry:), but he aspires to enter industry and eventually found startups leveraging CS and CE for humanitarian purposes. He enjoys reading sci-fi, writing elegant code, teaching, and doing computer-aided design (no, really, _what a nerd_). For professional inquiries, email [allen dot jiang at berkeley dot edu](mailto:allen.jiang@berkeley.edu) or connect through [LinkedIn at http://allenjiang.rocks/.](http://allenjiang.rocks)
 
 Languages: _Java, C#, Python, ASH, Racket, SQL, etc._
@@ -9,6 +19,8 @@ Languages: _Java, C#, Python, ASH, Racket, SQL, etc._
 * **KoLWiki accounts**: professorjellybean
 * **KoL Forum accounts**: professorjellybean
 * **GitHub**: [AllenTuring](https://github.com/AllenTuring)
+
+&nbsp;
 
 ***
 
