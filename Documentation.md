@@ -152,6 +152,8 @@ Mines at square (4, 2) in Mine 6 [(the Gold mine)](http://kol.coldfront.net/thek
 
     buffer page = utils_mining_mineAtSpot(6, 4, 2);
 
+&nbsp;
+
 ***
 
 ##### Want to contribute to this project?
