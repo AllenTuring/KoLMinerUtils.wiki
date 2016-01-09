@@ -6,10 +6,14 @@
     * [Internal Documentation](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#internal-documentation)
     * [Structure](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#structure)
 * [Utilities](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#utilities)
+    * [Mine Information](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mine-information)
     * [Player Information](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#player-information)
         * [wearingMiningGear](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#wearingmininggear)
         * [canMine](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#canmine)
     * [Mine Parsing](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mine-parsing)
+    * [Actions](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#actions)
+        * [pwhash](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#pwhash)
+        * [mineAtSpot](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mineatspot)
 
 &nbsp;
 
@@ -51,11 +55,14 @@ Appropriate indentation with a buffer size of four spaces should be applied. All
 
 Features available within the KoLMinerUtils library in `utils_mining.ash`.
 
+## Mine Information
+These functions are passive information about the mine and do not require the mine to be loaded. They do not perform any actions.
+
 ## Player predicates
 These functions are concerned with the player state and do not require the mine to be loaded. They do not perform any actions.
 
 #### wearingMiningGear
-* **boolean** utils_mining_wearingMiningGear()
+* **boolean** `utils_mining_wearingMiningGear()`
 
 Checks whether or not the player is equipped to mine generic mines. This includes the [Knob shaft](http://kol.coldfront.net/thekolwiki/index.php/Deep_Inside_the_Knob_Shaft), [Itznotyerzitz_Mine](http://kol.coldfront.net/thekolwiki/index.php/Inside_of_Itznotyerzitz_Mine), and [the Gummi Mine (retired)](http://kol.coldfront.net/thekolwiki/index.php/The_Gummi_Mine).
 
@@ -77,11 +84,11 @@ The following code checks if the player is properly equipped to mine, and if the
 &nbsp;
 
 #### canMine
-* **int** utils_mining_canMine()
-* **int** utils_mining_canMine(int mineNum)
-* **int** utils_mining_canMine(string mineName)
+* **int** `utils_mining_canMine()`
+* **int** `utils_mining_canMine(int mineCode)`
+* **int** `utils_mining_canMine(string mine)`
 
-Returns the status of the player with regards to mining:
+Returns the status of the player with regards to mining as a **int** code.
 
 Return codes:
 * 0 - Fit to mine.
@@ -111,20 +118,39 @@ The following code checks if a player is ready to mine at Mine 6 [(the Gold mine
 &nbsp;
 
 ## Mine Parsing
-These functions are concerned with the loading and processing of the mine's data.
+These functions are concerned with the loading and processing of the mine's data. They do not perform any actions.
+
+&nbsp;
+
+## Actions
+These functions execute actions that may have irreversible changes. Use with caution.
 
 #### pwhash
-**string** pwhash;
+**string** `utils_mining_pwhash`;
 
 Field whose value is `"&pwd=" + my_hash()`, to be used for HTTP POST requests to the server.
+
+This field is present for performance but not recommended for external use.
+
+##### Example
+
+Mines at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page. (Not recommended; use [mineAtSpot](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mineatspot) instead)
+
+    buffer page = visit_url("mining.php?mine=6&which=9" + utils_mining_pwhash, true);
+
+&nbsp;
+
+#### mineAtSpot
+* **buffer** `utils_mining_mineAtSpot(int mineCode, int col, int row)`
+* **buffer** `utils_mining_mineAtSpot(string mine, int col, int row)`
+
+Visits the mine at `mineCode` or the mine called `mine` and attempts to mine at square (`col`, `row`). Returns the resultant page as a **buffer**.
 
 ##### Example
 
 Mines at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page.
 
-    buffer page = visit_url("mining.php?mine=6&which=9" + pwhash, true);
-
-&nbsp;
+    buffer page = visit_url("mining.php?mine=6&which=9" + utils_mining_pwhash, true);
 
 ***
 
