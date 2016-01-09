@@ -134,7 +134,7 @@ This field is present for performance but not recommended for external use.
 
 ##### Example
 
-Mines at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page. (Not recommended; use [mineAtSpot](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mineatspot) instead)
+Mines at square (1, 1) Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page. (Not recommended; use [mineAtSpot](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mineatspot) instead)
 
     buffer page = visit_url("mining.php?mine=6&which=9" + utils_mining_pwhash, true);
 
@@ -148,9 +148,9 @@ Visits the mine at `mineCode` or the mine called `mine` and attempts to mine at 
 
 ##### Example
 
-Mines at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page.
+Mines at square (4, 2) in Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page.
 
-    buffer page = visit_url("mining.php?mine=6&which=9" + utils_mining_pwhash, true);
+    buffer page = utils_mining_mineAtSpot(6, 4, 2);
 
 ***
 
