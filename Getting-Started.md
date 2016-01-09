@@ -1,8 +1,8 @@
 ###Table of Contents
 
-* [Get Started with The Kingdom of Loathing](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#the-kingdom-of-loathing)
-* [Get Started with KoLMafia](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#get-smart-get-mafia)
-* [Get Started with KoLMinerUtils](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#use-kolminerutils-in-your-script)
+* [Get Started with The Kingdom of Loathing](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started#the-kingdom-of-loathing)
+* [Get Started with KoLMafia](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started#get-smart-get-mafia)
+* [Get Started with KoLMinerUtils](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started#use-kolminerutils-in-your-script)
 
 &nbsp;
 
