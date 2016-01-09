@@ -58,6 +58,8 @@ Features available within the KoLMinerUtils library in `utils_mining.ash`.
 ## Mine Information
 These functions are passive information about the mine and do not require the mine to be loaded. They do not perform any actions.
 
+&nbsp;
+
 ## Player predicates
 These functions are concerned with the player state and do not require the mine to be loaded. They do not perform any actions.
 
