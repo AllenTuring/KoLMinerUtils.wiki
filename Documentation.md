@@ -49,7 +49,7 @@ Appropriate indentation with a buffer size of four spaces should be applied. All
 
 # Utilities
 
-Features available within the KoLMinerUtils library in 'utils_mining.ash'.
+Features available within the KoLMinerUtils library in `utils_mining.ash`.
 
 ## Player predicates
 These functions are concerned with the player state and do not require the mine to be loaded. They do not perform any actions.
@@ -92,6 +92,21 @@ Return codes:
 * 5 - [Improperly equipped.](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#wearingmininggear)
 
 Note that utils_mining_canMine() without predicates does not return any mine-specific information and therefore does not detect code 1, unsafe hp/mp in code 3, or code 5.
+
+##### Example
+
+The following code checks if a player is ready to mine at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29). If it is, it attempts to mine the square (2,4). If not, it prints information to the CLI.
+
+    switch (utils_mining_canMine(6)) {
+        case 0:
+            mineAt(6, 2, 4);
+            break;
+        case 1: print("can't go there.", "red"); break;
+        case 2: print("No adventures left.", "red"); break;
+        case 3: print("need to heal/restore mp", "black"); break;
+        case 4: print("You're drunk, bub.", "red"); break;
+        case 5: print("Put on more clothes.", "black"); break;
+    }
 
 &nbsp;
 
