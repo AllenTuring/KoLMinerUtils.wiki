@@ -1,8 +1,4 @@
 # Project Contributors
-
-***
-Allen Jiang
-
 ***
 ## Allen Jiang
 ### Bio
