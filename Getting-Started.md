@@ -1,5 +1,13 @@
+###Table of Contents
+
+* [Get Started with The Kingdom of Loathing](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#the-kingdom-of-loathing)
+* [Get Started with KoLMafia](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#get-smart-get-mafia)
+* [Get Started with KoLMinerUtils](https://github.com/AllenTuring/KoLMinerUtils/wiki/Getting-Started/_edit#use-kolminerutils-in-your-script)
+
+&nbsp;
+
+
 ### The Kingdom of Loathing
-##### Join KoL!
 To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofloathing.com/). Come play, it's fun!
 
 ### Get smart. Get Mafia.
