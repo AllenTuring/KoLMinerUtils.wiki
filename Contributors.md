@@ -1,11 +1,11 @@
 ### Allen Jiang
 Allen is a UC Berkeley EECS (Electrical Engineering and Computer Science) student from Louisville, Kentucky. He's passionate about automation and intelligent software design. His past projects in computer science have primarily focused on applications of computer science in research (almost all protected under NDA, academic honor, or other nonpublishing restrictions :cry:), but he aspires to enter industry and eventually found startups leveraging CS and CE for humanitarian purposes. He enjoys reading sci-fi, writing elegant code, teaching, and doing computer-aided design (no, really, _what a nerd_). For professional inquiries, email [allen dot jiang at berkeley dot edu](mailto:allen.jiang@berkeley.edu) or connect through [LinkedIn at http://allenjiang.rocks/.](http://allenjiang.rocks)
 
-Languages: Java, C#, Python, ASH, Racket, SQL, etc.
+Languages: _Java, C#, Python, ASH, Racket, SQL, etc._
 
-Gameplay style: :spades: :diamonds:
+[Gameplay style](https://en.wikipedia.org/wiki/Bartle_Test): :spades: :diamonds:
 
-* **KoL Accounts**: professorjellybean (custody, main), eliteaccordion (deprecated, main), oddjelly (bot), jelly_pvpmult (toastbot), marshmallow452 (custody), slicer500 (custody), pjb (clan), brianne_jaybean (clan, joint), skylar_jaybean (clan, joint)
+* **KoL Accounts**: professorjellybean _(custody, main)_, eliteaccordion _(deprecated, main)_, oddjelly _(bot)_, jelly_pvpmult _(custody, toast)_, marshmallow452 _(custody)_, slicer500 _(custody)_, pjb _(custody, clan)_, brianne_jaybean _(clan, joint)_, skylar_jaybean _(clan, joint)_
 * **KoLWiki accounts**: professorjellybean
 * **KoL Forum accounts**: professorjellybean
 * **GitHub**: [AllenTuring](https://github.com/AllenTuring)
