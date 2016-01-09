@@ -17,8 +17,8 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 * [Basic Scripting Guide](http://kolmafia.sourceforge.net/scripting.html)
 * [Advanced Scripting Guide](http://kolmafia.sourceforge.net/advanced.html)
 
-### Get KoLMinerUtils in your script
-##### Use this Library
+### Use KoLMinerUtils in your script
+##### To Use this Library:
 1. Start a GitHub or an SVN repository that passes [Mafia validation](http://wiki.kolmafia.us/index.php?title=SVN_Primer).
 1. Add the line `https://github.com/AllenTuring/KoLMinerUtils/trunk to dependencies.txt` in the root directory of your SVN-style repository.
 2. In your .ASH script, write `import <utils_mining.ash>;` at the top of your file.
