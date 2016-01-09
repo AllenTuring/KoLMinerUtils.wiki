@@ -116,7 +116,7 @@ These functions are concerned with the loading and processing of the mine's data
 #### pwhash
 **string** pwhash;
 
-Defined as final. Field whose value is `"&pwd=" + my_hash()`, to be used for HTTP POST requests to the server.
+Field whose value is `"&pwd=" + my_hash()`, to be used for HTTP POST requests to the server.
 
 ##### Example
 
