@@ -10,6 +10,8 @@
 ### The Kingdom of Loathing
 To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofloathing.com/). Come play, it's fun!
 
+&nbsp;
+
 ### Get smart. Get Mafia.
 ##### Download KoLMafia
 1. [Install Java](https://www.java.com/en/download/) if you don't have it.
@@ -24,6 +26,8 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 ##### Learn to write scripts:
 * [Basic Scripting Guide](http://kolmafia.sourceforge.net/scripting.html)
 * [Advanced Scripting Guide](http://kolmafia.sourceforge.net/advanced.html)
+
+&nbsp;
 
 ### Use KoLMinerUtils in your script
 ##### To Use this Library:
