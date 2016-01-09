@@ -113,6 +113,17 @@ The following code checks if a player is ready to mine at Mine 6 [(the Gold mine
 ## Mine Parsing
 These functions are concerned with the loading and processing of the mine's data.
 
+#### pwhash
+**string** pwhash;
+
+Defined as final. Field whose value is `"&pwd=" + my_hash()`, to be used for HTTP POST requests to the server.
+
+##### Example
+
+Mines at Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolwiki/index.php/The_Velvet_/_Gold_Mine_%28Mining%29) and writes it to the **buffer** page.
+
+    buffer page = visit_url("mining.php?mine=6&which=9" + pwhash, true);
+
 &nbsp;
 
 ***
