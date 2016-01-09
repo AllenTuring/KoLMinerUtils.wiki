@@ -33,6 +33,8 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 
 Kmail professorjellybean (#2410942) in-game with issues, or interact right here on GitHub.
 
+&nbsp;
+
 ***
 
 ##### Want to contribute to this project?
