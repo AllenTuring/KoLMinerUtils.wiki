@@ -1,4 +1,3 @@
-# Welcome to the KoLMinerUtils wiki!
 
 ## Introduction
 KoLMinerUtils provides extended mining functionality in the Mafia automation environment for the Kingdom of Loathing. It consists of one ASH relay script,
