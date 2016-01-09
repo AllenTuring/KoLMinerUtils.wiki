@@ -4,9 +4,9 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 
 ### Get smart. Get Mafia.
 ##### Download KoLMafia
-* [Download Java](https://www.java.com/en/download/) if you don't have it.
-* Get the latest build of [KoLMafia](http://builds.kolmafia.us/)!
-* Get [Daily Downloader](https://github.com/wrldwzrd89/kolmafia-daily-downloader).
+1. [Install Java](https://www.java.com/en/download/) if you don't have it.
+2. Download the latest build of [KoLMafia](http://builds.kolmafia.us/).
+3. Download wrldwzrd89's [Daily Downloader](https://github.com/wrldwzrd89/kolmafia-daily-downloader).
 
 ##### Mafia resources
 * [See the tutorial.](http://wiki.kolmafia.us/index.php?title=KoLmafia_Guide)
@@ -19,9 +19,11 @@ To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofl
 
 ### Get KoLMinerUtils in your script
 ##### Use this Library
-- Add the line `https://github.com/AllenTuring/KoLMinerUtils/trunk to dependencies.txt` in the root directory of your SVN-style repository.
-- In your .ASH script, write `import <utils_mining.ash>;` at the top of your file.
-- Kmail (#2410942) with issues, or interact here on GitHub.
+1. Start a GitHub or an SVN repository that passes [Mafia validation](http://wiki.kolmafia.us/index.php?title=SVN_Primer).
+1. Add the line `https://github.com/AllenTuring/KoLMinerUtils/trunk to dependencies.txt` in the root directory of your SVN-style repository.
+2. In your .ASH script, write `import <utils_mining.ash>;` at the top of your file.
+
+Kmail professorjellybean (#2410942) in-game with issues, or interact right here on GitHub.
 
 ##### Want to contribute to this project?
 
