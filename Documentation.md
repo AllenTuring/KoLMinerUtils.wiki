@@ -143,10 +143,12 @@ Mines at square (1, 1) Mine 6 [(the Gold mine)](http://kol.coldfront.net/thekolw
 &nbsp;
 
 #### mineAtSpot
+* **buffer** `utils_mining_mineAtSpot(int mineCode, int square)`
 * **buffer** `utils_mining_mineAtSpot(int mineCode, int col, int row)`
+* **buffer** `utils_mining_mineAtSpot(string minem int square)`
 * **buffer** `utils_mining_mineAtSpot(string mine, int col, int row)`
 
-Visits the mine at `mineCode` or the mine called `mine` and attempts to mine at square (`col`, `row`). Returns the resultant page as a **buffer**.
+Visits the mine at `mineCode` or the mine called `mine` and attempts to mine at the square given by the number `square` or the coordinates (`col`, `row`). Returns the resultant page as a **buffer**.
 
 ##### Example
 
