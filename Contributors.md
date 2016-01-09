@@ -5,7 +5,7 @@ Languages: _Java, C#, Python, ASH, Racket, SQL, etc._
 
 [Gameplay style](https://en.wikipedia.org/wiki/Bartle_Test): :spades: :diamonds:
 
-* **KoL Accounts**: professorjellybean _(custody, main)_, eliteaccordion _(deprecated, main)_, oddjelly _(bot)_, jelly_pvpmult _(custody, toast)_, marshmallow452 _(custody)_, slicer500 _(custody)_, pjb _(custody, clan)_, brianne_jaybean _(clan, joint)_, skylar_jaybean _(clan, joint)_
+* **KoL Accounts**: professorjellybean _(custody, main)_, eliteaccordion _(deprecated, main)_, oddjelly _(bot)_, jelly_pvpmult _(custody, toast)_, marshmallow452 _(custody)_, slicer500 _(custody)_, pjb _(custody, clan)_, brianne_jaybean _(custody, clan, joint)_, skylar_jaybean _(custody, clan, joint)_
 * **KoLWiki accounts**: professorjellybean
 * **KoL Forum accounts**: professorjellybean
 * **GitHub**: [AllenTuring](https://github.com/AllenTuring)
