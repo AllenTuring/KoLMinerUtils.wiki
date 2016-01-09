@@ -25,7 +25,7 @@ The file **MUST** end with a newline.
 
 #### Naming
 
-Since there is no package schema in ASH scripts, all names of elements of this library should start with the prefix `utils_mining_`. All suffix names follow the programming [lowerCamelCase](https://en.wikipedia.org/wiki/CamelCase) naming convention.
+Since there is no package schema in ASH scripts, all names of elements of this library should start with the prefix `utils_mining_`. All suffix names follow the programming [lowerCamelCase](https://en.wikipedia.org/wiki/CamelCase) naming convention. Parameter names, function names, and field names must be descriptive. (Please, no cultural references).
 
 #### Usage
 
@@ -35,7 +35,7 @@ This library is not intended to be directly usable from the graphical CLI.
 
 Major sections should be marked with `/** two-asterisk **/` level comments and minor sections should be marked with `/** three-asterisk ***/` level comments.
 
-All functions and fields should be fully described with `//doubleslash` commentary. If expensive, runtime and space bounds should be provided. They should be separated with at least one blank line. Variable and function names must be descriptive.
+All functions and fields should be fully described with `//doubleslash` commentary. If expensive, runtime and space bounds should be provided.
 
 #### Structure
 
@@ -43,7 +43,7 @@ Helper functions should appear before their children. They should have their own
 
 Fields and functions should appear in the file as closely as possible to the order they appear here.
 
-Appropriate indentation with a buffer size of four spaces should be applied.
+Appropriate indentation with a buffer size of four spaces should be applied. All separate elements should be separated with blank lines.
 
 &nbsp;
 
@@ -52,7 +52,7 @@ Appropriate indentation with a buffer size of four spaces should be applied.
 Features available within the KoLMinerUtils library in 'utils_mining.ash'.
 
 ## Player predicates
-These functions are concerned with the playerstate and do not require the mine to be loaded. They do not perform any actions.
+These functions are concerned with the player state and do not require the mine to be loaded. They do not perform any actions.
 
 #### wearingMiningGear
 * **boolean** utils_mining_wearingMiningGear()
