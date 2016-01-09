@@ -60,7 +60,7 @@ These functions are passive information about the mine and do not require the mi
 
 &nbsp;
 
-## Player predicates
+## Player Information
 These functions are concerned with the player state and do not require the mine to be loaded. They do not perform any actions.
 
 #### wearingMiningGear
