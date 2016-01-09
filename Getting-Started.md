@@ -1,21 +1,28 @@
-#### Join KoL!
-[Come play Kingdom of Loathing with us.](http://www.kingdomofloathing.com/)
+### The Kingdom of Loathing
+##### Join KoL!
+To start with, you'll need a [Kingdom of Loathing account](http://www.kingdomofloathing.com/). Come play, it's fun!
 
-#### Get KoLMafia
+### Get smart. Get Mafia.
+##### Download KoLMafia
 * [Download Java](https://www.java.com/en/download/) if you don't have it.
 * Get the latest build of [KoLMafia](http://builds.kolmafia.us/)!
 * Get [Daily Downloader](https://github.com/wrldwzrd89/kolmafia-daily-downloader).
 
-#### Mafia resources
+##### Mafia resources
 * [See the tutorial.](http://wiki.kolmafia.us/index.php?title=KoLmafia_Guide)
 * [Bookmark the Mafia manual.](http://kolmafia.sourceforge.net/manual.html)
 * Check out the Mafia [wiki](http://wiki.kolmafia.us/index.php?title=Main_Page) and [forums](http://kolmafia.us/) for help.
 
-Want to write scripts?
+##### Learn to write scripts:
 * [Basic Scripting Guide](http://kolmafia.sourceforge.net/scripting.html)
 * [Advanced Scripting Guide](http://kolmafia.sourceforge.net/advanced.html)
 
-#### Use this Library
+### Get KoLMinerUtils in your script
+##### Use this Library
 - Add the line `https://github.com/AllenTuring/KoLMinerUtils/trunk to dependencies.txt` in the root directory of your SVN-style repository.
 - In your .ASH script, write `import <utils_mining.ash>;` at the top of your file.
 - Kmail (#2410942) with issues, or interact here on GitHub.
+
+##### Want to contribute to this project?
+
+[Fork](https://help.github.com/articles/fork-a-repo/), add [documented changes](http://docs.writethedocs.org/writing/beginners-guide-to-docs/) on [a new branch](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/), [test](https://en.wikipedia.org/wiki/Software_testing), [merge](https://help.github.com/enterprise/11.10.340/user/articles/merging-branches/), and [create a pull request](https://help.github.com/articles/creating-a-pull-request/).
