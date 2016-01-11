@@ -9,6 +9,7 @@
     * [Mine Information](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mine-information)
     * [Player Information](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#player-information)
         * [wearingMiningGear](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#wearingmininggear)
+        * [canAdventure](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#canadventure)
         * [canMine](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#canmine)
     * [Mine Parsing](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#mine-parsing)
     * [Actions](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#actions)
@@ -85,8 +86,32 @@ The following code checks if the player is properly equipped to mine, and if the
 
 &nbsp;
 
+#### canAdventure
+* **int** `utils_mining_canAdventure()`
+
+Returns the status of the player with regards to adventuring in general as a **int** code.
+
+Note that this shares its codes with `canMine`.
+
+Return codes:
+* 0 - Fit to mine.
+* 1 - Has no [adventures](http://kol.coldfront.net/thekolwiki/index.php/Adventures) left.
+* 2 - [Beaten up](http://kol.coldfront.net/thekolwiki/index.php/Beaten_Up)/Unsafe [hp](http://kol.coldfront.net/thekolwiki/index.php/HP) or [mp](http://kol.coldfront.net/thekolwiki/index.php/MP).
+* 3 - [Drunk](http://kol.coldfront.net/thekolwiki/index.php/Drunkenness).
+
+##### Example
+
+The following code checks if a player is ready to adventure at any mining spot. If not, it prints information to the CLI.
+
+    switch (utils_mining_canAdventure()) {
+        case 0: break;
+        case 1: print("can't go there.", "red"); break;
+        case 2: print("No adventures left.", "red"); break;
+        case 3: print("need to heal/restore mp", "black"); break;
+    }
+
+
 #### canMine
-* **int** `utils_mining_canMine()`
 * **int** `utils_mining_canMine(int mineCode)`
 * **int** `utils_mining_canMine(string mine)`
 
@@ -94,13 +119,11 @@ Returns the status of the player with regards to mining as a **int** code.
 
 Return codes:
 * 0 - Fit to mine.
-* 1 - No access to the mine
-* 2 - Has no [adventures](http://kol.coldfront.net/thekolwiki/index.php/Adventures) left.
-* 3 - [Beaten up](http://kol.coldfront.net/thekolwiki/index.php/Beaten_Up)/Unsafe [hp](http://kol.coldfront.net/thekolwiki/index.php/HP) or [mp](http://kol.coldfront.net/thekolwiki/index.php/MP).
-* 4 - [Drunk](http://kol.coldfront.net/thekolwiki/index.php/Drunkenness).
+* 1 - Has no [adventures](http://kol.coldfront.net/thekolwiki/index.php/Adventures) left.
+* 2 - [Beaten up](http://kol.coldfront.net/thekolwiki/index.php/Beaten_Up)/Unsafe [hp](http://kol.coldfront.net/thekolwiki/index.php/HP) or [mp](http://kol.coldfront.net/thekolwiki/index.php/MP).
+* 3 - [Drunk](http://kol.coldfront.net/thekolwiki/index.php/Drunkenness).
+* 4 - No access to the mine.
 * 5 - [Improperly equipped.](https://github.com/AllenTuring/KoLMinerUtils/wiki/Documentation#wearingmininggear)
-
-Note that utils_mining_canMine() without predicates does not return any mine-specific information and therefore does not detect code 1, unsafe hp/mp in code 3, or code 5.
 
 ##### Example
 
